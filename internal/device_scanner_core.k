@@ -1,4 +1,4 @@
-namespace core;
+namespace device_scanner_core;
 
 import std;
 

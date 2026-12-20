@@ -1,7 +1,7 @@
 namespace device_scanner;
 
 import std;
-import .internal.core;
+import .internal.device_scanner_core;
 
 struct Scanner {
     attached:      bool = true,
@@ -26,7 +26,7 @@ fn scan_page(sc: Scanner&, dpi: i64, channels: i64) -> ScanResult {
     if !sc.attached || !sc.paper_loaded {
         return ScanResult { ok: false, rc: 1, .. };
     }
-    if !core::dpi_valid(dpi) || (channels != 1 && channels != 3) {
+    if !device_scanner_core::dpi_valid(dpi) || (channels != 1 && channels != 3) {
         return ScanResult { ok: false, rc: 2, .. };
     }
     let scale = dpi / 150;
