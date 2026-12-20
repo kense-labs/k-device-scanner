@@ -1,6 +1,6 @@
 # k-device-scanner
 
-K1138 · 文档扫描接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1138 · 文档扫描接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 文档扫描仪接口，校验设备在线、送纸器就绪与 DPI（150/300/600）挡位，估算单页图像字节数。
 
@@ -11,7 +11,7 @@ K1138 · 文档扫描接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_scanner;`：
 
 ```sh
-k add kense-labs/k-device-scanner --version "^0.1.0"
+k add kense-labs/k-device-scanner --version "^0.1.1"
 k lock
 k audit
 ```
