@@ -1,0 +1,8 @@
+{
+  "scope": "文档扫描仪接口，校验设备在线、送纸器就绪与 DPI（150/300/600）挡位，估算单页图像字节数。",
+  "domain": "在线态、送纸器就绪、DPI 挡位与色彩通道数共 36 组扫描验证。",
+  "mutant": [
+    "    if !sc.attached || !sc.paper_loaded {",
+    "    if !sc.attached {"
+  ]
+}
