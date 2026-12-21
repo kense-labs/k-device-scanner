@@ -16,13 +16,13 @@ struct ScanResult {
     est_kb: i64  = 0,
 }
 
-fn scanner_diagnostic(rc: i64) -> const u8[:] {
+inline fn scanner_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "scanner detached or feeder empty"; }
     return "unsupported scan DPI or color channel count";
 }
 
-fn scan_page(sc: Scanner&, dpi: i64, channels: i64) -> ScanResult {
+inline fn scan_page(sc: Scanner&, dpi: i64, channels: i64) -> ScanResult {
     if !sc.attached || !sc.paper_loaded {
         return ScanResult { ok: false, rc: 1, .. };
     }
